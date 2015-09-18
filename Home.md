@@ -6,3 +6,6 @@ http://www.opencart.com/index.php?route=extension/extension/info&extension_id=39
 MultiMerch
 
 http://www.opencart.com/index.php?route=extension/extension/info&extension_id=18376&filter_search=marketplace&filter_download_id=37
+
+
+http://community.multimerch.com/t/fatal-error-class-controllersellercatalog-not-found-after-it-was-working-fine/63/2
